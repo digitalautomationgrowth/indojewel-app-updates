@@ -1,4 +1,3 @@
 INDOJEWEL — V1.5
 
-• Invoice: updated PAYMENT INSTRUCTION (bank details).
-• Invoice: IEC No. printed with its leading zero.
+• Invoice: IEC No. printed with its leading zero (0310008875).
