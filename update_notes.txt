@@ -1,1 +1,4 @@
-New Updated Version 1.4
+INDOJEWEL — V1.5
+
+• Invoice: updated PAYMENT INSTRUCTION (bank details).
+• Invoice: IEC No. printed with its leading zero.
