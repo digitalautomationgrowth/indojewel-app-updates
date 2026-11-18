@@ -1,1 +1,1 @@
-1.4|https://github.com/digitalautomationgrowth/indojewel-app-updates/releases/download/v1.4/INDOJEWEL_Invoice_ProcessorV1.4.exe
+1.5|https://github.com/digitalautomationgrowth/indojewel-app-updates/releases/download/v1.5/INDOJEWEL_Invoice_ProcessorV1.5.exe
