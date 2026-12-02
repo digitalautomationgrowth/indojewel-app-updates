@@ -1,3 +1,5 @@
-INDOJEWEL — V1.5
+INDOJEWEL — V1.6
 
-• Invoice: IEC No. printed with its leading zero (0310008875).
+• Customs packing list: when the packing list carries extra diamond lines in a separate block at the top (no design numbers), every line now goes to its own design — matched with the Value Addition report's carats. Earlier these lines were left out, so designs showed only their first diamond line and the diamond total came out short.
+
+• Brass / imitation pieces with no KT no longer get a default 18KT: the KT stays blank and the lot shows no #VALUE! error in the customs packing list totals.
